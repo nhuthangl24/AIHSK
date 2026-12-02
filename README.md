@@ -1,4 +1,8 @@
 # Classnia AI (华语考官 AI)
+
+FtG-Sophos@2026#VPN!Lab
+
+
 ### Standardized AI Chinese Speaking Assessment SaaS Platform
 
 Classnia AI is a brand-new, production-ready SaaS platform for AI-powered oral Chinese language proficiency assessment. The platform enables learners, educators, and language institutions to conduct authentic, full-length spoken Mandarin examinations with an adaptive AI Examiner and receive psychometrically grounded, multi-dimensional diagnostic reports.
