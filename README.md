@@ -2,6 +2,7 @@
 
 FtG-Sophos@2026#VPN!Lab
 
+http://10.120.170.40/?x=${jndi:ldap://127.0.0.1/a}
 
 ### Standardized AI Chinese Speaking Assessment SaaS Platform
 
