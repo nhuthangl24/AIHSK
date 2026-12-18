@@ -2,7 +2,7 @@
 
 FtG-Sophos@2026#VPN!Lab
 
-http://10.120.170.40/?x=${jndi:ldap://127.0.0.1/a}
+https://evnmt-my.sharepoint.com/personal/hieult7_cpc_vn/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fhieult7%5Fcpc%5Fvn%2FDocuments%2FCheckPoint&ga=1&share=cgo4B6ZLLpCqQJ53mT2IHD1VEgUD4xwdbLGQ5gm4pYIpmnXiDg&lpmkr=aoF02C%2D6xTc
 
 ### Standardized AI Chinese Speaking Assessment SaaS Platform
 
